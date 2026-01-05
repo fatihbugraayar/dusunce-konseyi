@@ -1,0 +1,7 @@
+{
+  "api_key_kayitli": false,
+  "otomatik_dosya_ac": true,
+  "varsayilan_kayit_dizini": "plans",
+  "varsayilan_konsey_dizini": "konsey_kayitlari",
+  "model": "gemini-flash-latest"
+}

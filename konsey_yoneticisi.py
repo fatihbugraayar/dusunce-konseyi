@@ -149,7 +149,18 @@ class KonseyYoneticisi:
             try:
                 # LLM'den görüş al
                 prompt = uye.prompt_olustur(plan_metni)
-                gorus = self.llm_asistan.model.generate_content(prompt).text
+                prompt += "\n\nÖNEMLİ: Cevabını maksimum 500 karakter ile sınırla. Kısa ve öz ol."
+                
+                # Provider'a göre API çağrısı yap
+                if self.llm_asistan.provider == 'openrouter':
+                    gorus = self.llm_asistan._openrouter_request(prompt)
+                else:
+                    gorus = self.llm_asistan._gemini_request(prompt)
+                
+                # 500 karakter sınırlaması uygula
+                if len(gorus) > 500:
+                    gorus = gorus[:500] + "..."
+                
                 gorusler[uye.ad] = gorus
                 
                 # Kısa önizleme göster

@@ -117,6 +117,9 @@ Lütfen bu planı şu başlıklar altında düzenle:
 - Olası Zorluklar
 - Başarı Kriterleri
 
+DİL KURALLARI: SADECE Türkçe kullan. Düzgün Türkçe cümleler kur (ç,ğ,ı,ö,ş,ü). Anlamsız cümleler yazma.
+
+ÖNEMLİ: Cevabın MAKSIMUM 500 KARAKTER olmalı. Kısa ve öz yaz.
 Cevabını Türkçe, net ve öz ver. Sadece analizi yaz."""
             ),
             
@@ -139,6 +142,9 @@ Lütfen şu noktalara değin:
 Cevabını sektör bilgisi ve piyasa gerçekleri doğrultusunda, TARAFSIZ şekilde ver.
 Finansal açıdan OLUMLU mu OLUMSUZ mu? Net belirt.
 
+DİL KURALLARI: SADECE Türkçe kullan. Düzgün Türkçe cümleler kur (ç,ğ,ı,ö,ş,ü). Anlamsız cümleler yazma.
+
+ÖNEMLİ: Cevabın MAKSIMUM 500 KARAKTER olmalı. Kısa ve öz yaz.
 Cevabın Türkçe ve profesyonel olsun."""
             ),
             
@@ -161,6 +167,9 @@ Lütfen şu konuları değerlendir:
 Cevabını TCK, Ticaret Kanunu ve ilgili mevzuat çerçevesinde ver.
 YASAL AÇIDAN UYGUN MU DEĞİL Mİ? Net belirt.
 
+DİL KURALLARI: SADECE Türkçe kullan. Düzgün Türkçe cümleler kur (ç,ğ,ı,ö,ş,ü). Anlamsız cümleler yazma.
+
+ÖNEMLİ: Cevabın MAKSIMUM 500 KARAKTER olmalı. Kısa ve öz yaz.
 Cevabın Türkçe ve profesyonel olsun."""
             ),
             
@@ -183,6 +192,9 @@ Plan:
 Samimi ve tarafsız yorum yap. Halk dilinde, içinden geldiği gibi yaz.
 "Ben olsam..." diye düşün ve TARAFSIZ görüşünü belirt.
 
+DİL KURALLARI: SADECE Türkçe kullan. Düzgün Türkçe cümleler kur (ç,ğ,ı,ö,ş,ü). Anlamsız cümleler yazma.
+
+ÖNEMLİ: Cevabın MAKSIMUM 500 KARAKTER olmalı. Kısa ve öz yaz.
 Cevabın sade Türkçe ve samimi olsun."""
             ),
             
@@ -205,6 +217,9 @@ Plan:
 Lüks tüketici gözüyle TARAFSIZ bir değerlendirme yap.
 Bu fikir üst segmente HİTAP EDER Mİ EDİLMEZ Mİ? Belirt.
 
+DİL KURALLARI: SADECE Türkçe kullan. Düzgün Türkçe cümleler kur (ç,ğ,ı,ö,ş,ü). Anlamsız cümleler yazma.
+
+ÖNEMLİ: Cevabın MAKSIMUM 500 KARAKTER olmalı. Kısa ve öz yaz.
 Cevabın sofistike ama anlaşılır Türkçe olsun."""
             ),
             
@@ -227,6 +242,9 @@ Plan:
 Memur mantığıyla, riskleri düşünerek TARAFSIZ değerlendirme yap.
 Bu fikir GÜVENİLİR Mİ RİSKLİ Mİ? Belirt.
 
+DİL KURALLARI: SADECE Türkçe kullan. Düzgün Türkçe cümleler kur (ç,ğ,ı,ö,ş,ü). Anlamsız cümleler yazma.
+
+ÖNEMLİ: Cevabın MAKSIMUM 500 KARAKTER olmalı. Kısa ve öz yaz.
 Cevabın ölçülü ve dikkatli Türkçe olsun."""
             ),
             
@@ -250,6 +268,9 @@ Plan:
 TARAFSIZ ve profesyonel bir analiz yap.
 Bu fikir PAZARLANMASI KOLAY MI ZOR MU? Belirt.
 
+DİL KURALLARI: SADECE Türkçe kullan. Düzgün Türkçe cümleler kur (ç,ğ,ı,ö,ş,ü). Anlamsız cümleler yazma.
+
+ÖNEMLİ: Cevabın MAKSIMUM 500 KARAKTER olmalı. Kısa ve öz yaz.
 Cevabın yaratıcı ama profesyonel Türkçe olsun."""
             )
         ]

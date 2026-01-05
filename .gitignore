@@ -6,10 +6,20 @@ __pycache__/
 .Python
 env/
 venv/
+.venv/
 ENV/
+*.egg-info/
+dist/
+build/
 
-# API Anahtarları
+# API Anahtarları ve Kişisel Ayarlar
 .env
+ayarlar.json
+konsey_uyeler.json
+
+# Example dosyaları ignore'dan çıkar (bunlar paylaşılacak)
+!.env.example
+!ayarlar.json.example
 
 # Çıktı dosyaları (kayıtlar)
 plans/
@@ -24,3 +34,6 @@ konsey_kayitlari/
 # OS
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log

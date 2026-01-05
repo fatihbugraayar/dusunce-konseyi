@@ -52,7 +52,7 @@ class AyarlarYoneticisi:
             "otomatik_dosya_ac": True,
             "varsayilan_kayit_dizini": "plans",
             "varsayilan_konsey_dizini": "konsey_kayitlari",
-            "model": "gemini-1.5-flash"
+            "model": "gemini-flash-latest"
         }
     
     def kaydet(self):

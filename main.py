@@ -36,7 +36,12 @@ class DusunceKonseyi:
         
         try:
             self.kayit_yoneticisi = KayitYoneticisi()
-            self.llm_asistan = LLMAsistan()
+            
+            # Seçili modeli al
+            secili_model = self.ayarlar_yoneticisi.ayar_goster('model')
+            print(f"🤖 Model: {secili_model}")
+            
+            self.llm_asistan = LLMAsistan(model_name=secili_model)
             self.konsey_yoneticisi = KonseyYoneticisi(self.llm_asistan)
             print("✓ Sistem başarıyla başlatıldı!")
             print()
@@ -419,22 +424,40 @@ class DusunceKonseyi:
         """Kullanılan modeli değiştirir."""
         print()
         print("Mevcut Modeller:")
-        print("1. gemini-1.5-flash (Hızlı, Ücretsiz)")
-        print("2. gemini-1.5-pro (Güçlü, Ücretli)")
+        print("\n🔷 Gemini 2.5 Modelleri (En Güncel):")
+        print("1. gemini-flash-latest (Hızlı, Ücretsiz)")
+        print("2. gemini-pro-latest (Güçlü, Ücretli)")
         print("3. gemini-2.0-flash-exp (Deneysel)")
+        print("4. gemini-flash-lite-latest (Hafif, Hızlı)")
+        print("\n🔶 Gemma 3 (Açık Kaynak - Yeni!):")
+        print("5. gemma-3-27b-it (27B parametre, Güçlü)")
+        print("6. gemma-3-12b-it (12B parametre, Hızlı)")
+        print("7. gemma-3-4b-it (4B parametre, Çok Hızlı)")
+        print("\n🌐 OpenRouter (Düşük Ücretli):")
+        print("8. openrouter/google/gemma-2-9b-it (Ucuz)")
+        print("9. openrouter/meta-llama/llama-3.2-3b-instruct (Çok Ucuz)")
         
-        secim = self._sayi_al("\nSeçim (1-3): ", 1, 3)
+        secim = self._sayi_al("\nSeçim (1-9): ", 1, 9)
         
         modeller = {
-            1: "gemini-1.5-flash",
-            2: "gemini-1.5-pro",
+            1: "gemini-flash-latest",
+            2: "gemini-pro-latest",
             3: "gemini-2.0-flash-exp",
-            4: "gemini-2.0-flash-lite"
+            4: "gemini-flash-lite-latest",
+            5: "gemma-3-27b-it",
+            6: "gemma-3-12b-it",
+            7: "gemma-3-4b-it",
+            8: "openrouter/google/gemma-2-9b-it",
+            9: "openrouter/meta-llama/llama-3.2-3b-instruct"
         }
         
         yeni_model = modeller[secim]
         self.ayarlar_yoneticisi.ayar_degistir('model', yeni_model)
         print(f"\n✅ Model {yeni_model} olarak ayarlandı!")
+        
+        if yeni_model.startswith('openrouter/'):
+            print("\n⚠️  OpenRouter modelleri için .env dosyasına OPENROUTER_API_KEY eklemeyi unutmayın!")
+        
         print("ℹ️  Değişikliğin etkili olması için uygulamayı yeniden başlatın.")
         
         print()
